@@ -1,6 +1,6 @@
 name: Security Scanning
 
-# Shared security scans from Gradient-DS/security-ci. `gate` is the check the
+# Shared security scans from Gradient-DS/ci-workflows. `gate` is the check the
 # org rulesets require once this repo is tier production (security-ci
 # governance/README.md); gitleaks always scans the full history.
 on:
@@ -16,7 +16,7 @@ on:
 jobs:
   source:
     if: github.event.pull_request.draft != true
-    uses: Gradient-DS/security-ci/.github/workflows/security-source.yml@71dea3696135309a19a1541157a249821bc08a2b # v16
+    uses: Gradient-DS/ci-workflows/.github/workflows/security-source.yml@6a8bc1128f49f21c0b05e35251aa1dc0d48ac8d4 # v20
     secrets: inherit
     permissions:
       contents: read
@@ -24,7 +24,7 @@ jobs:
   # Org pre-commit hooks as the CI backstop.
   pre-commit:
     if: github.event.pull_request.draft != true
-    uses: Gradient-DS/security-ci/.github/workflows/pre-commit.yml@71dea3696135309a19a1541157a249821bc08a2b # v16
+    uses: Gradient-DS/ci-workflows/.github/workflows/pre-commit.yml@6a8bc1128f49f21c0b05e35251aa1dc0d48ac8d4 # v20
     secrets: inherit
 
   gate:

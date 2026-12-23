@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - uses: Gradient-DS/security-ci/actions/linear-link@43c1a8f82ee335662937c7cf13c224a36c147d7a # linear-link v1
+      - uses: Gradient-DS/ci-workflows/actions/linear-link@6a8bc1128f49f21c0b05e35251aa1dc0d48ac8d4 # v20

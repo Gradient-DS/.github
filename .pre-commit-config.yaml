@@ -1,4 +1,4 @@
-# Org baseline (security-ci pre-commit/). Fast checks only; tests and type checks run in CI.
+# Org baseline (ci-workflows pre-commit/). Fast checks only; tests and type checks run in CI.
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
